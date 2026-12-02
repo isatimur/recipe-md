@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "recipe-md",
+  "displayName": "Recipe",
+  "version": "0.1.0",
+  "description": "Turn a recipe in your head into a card you can print, share or bind into a family cookbook. 4×6 in, A5, A4 or Letter cards and cookbook booklets, five themes, exact-fraction scaling and metric/US conversion. Install: /plugin marketplace add isatimur/recipe-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/recipe-md/",
+  "repository": "https://github.com/isatimur/recipe-md",
+  "license": "MIT",
+  "keywords": ["recipe", "recipe-card", "cookbook", "print", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

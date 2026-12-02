@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/recipe-md.schema.json",
+  "title": "Arroz doce da Avó Lurdes",
+  "subtitle": "Arroz cozido devagar em leite, com limão e canela",
+  "category": "Sobremesa · Beira Alta",
+  "intro": "A avó fazia-o aos domingos, numa panela de alumínio que ainda temos. Mexia sempre com a mesma colher de pau e nunca saía do fogão. Dizia que o arroz doce não gosta de pressa.",
+  "servings": 6,
+  "times": { "prep": 10, "cook": 50, "rest": 60 },
+  "ingredients": [
+    { "quantity": 1, "unit": "l", "item": "leite gordo" },
+    { "quantity": 200, "unit": "g", "item": "arroz carolino" },
+    { "quantity": 200, "unit": "g", "item": "açúcar" },
+    { "quantity": 500, "unit": "ml", "item": "água" },
+    { "quantity": 1, "item": "casca de limão", "note": "só a parte amarela" },
+    { "quantity": 1, "item": "pau de canela" },
+    { "quantity": 4, "item": "gemas de ovo" },
+    { "item": "sal", "note": "uma pitada" },
+    { "item": "canela em pó", "note": "para decorar" }
+  ],
+  "method": [
+    "Leve a água ao lume com o sal, a casca de limão e o pau de canela. Quando ferver, junte o arroz e deixe cozer até a água quase desaparecer.",
+    "Aqueça o leite noutra panela. Junte-o ao arroz aos poucos, uma concha de cada vez, sempre a mexer.",
+    "Deixe cozer em lume brando cerca de 35 minutos, até o arroz ficar macio e cremoso.",
+    "Junte o açúcar e mexa até derreter. Retire a casca de limão e o pau de canela.",
+    "Bata as gemas com duas colheres do arroz quente. Junte ao tacho fora do lume e mexa bem. Volte ao lume um minuto, sem deixar ferver.",
+    "Deite em travessas e deixe arrefecer. Desenhe a canela por cima com os dedos, como a avó fazia."
+  ],
+  "tips": [
+    "Use arroz carolino: fica mais cremoso do que o agulha.",
+    "Se engrossar demasiado ao arrefecer, junte um pouco de leite quente."
+  ],
+  "source": "Da Avó Lurdes, Viseu. Escrita à mão num caderno de 1974.",
+  "lang": "pt-PT",
+  "theme": "grandma"
+}

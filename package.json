@@ -1,0 +1,51 @@
+{
+  "name": "recipe-md",
+  "version": "0.1.0",
+  "description": "Turn a recipe in your head into a card you can print, share or bind into a family cookbook. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "recipe-md": "cli/recipe-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "recipe",
+    "recipe-card",
+    "cookbook",
+    "print",
+    "html",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/recipe-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/recipe-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/recipe-md/issues"
+  },
+  "license": "MIT"
+}

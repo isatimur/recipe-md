@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mrs. Hayashi&#39;s Oyakodon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+<style>
+@page{size:148mm 210mm;margin:0}
+:root{--page-w:148mm;--page-h:210mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d6d3cc;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:36px;padding:40px 16px}
+body.is-preview{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:40px}
+.preview{display:flex;flex-direction:column;align-items:center;gap:20px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c;order:-1}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;font-size:calc(var(--k) * var(--scale, 1) * 9.4pt);
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.16);overflow-wrap:break-word;font-kerning:normal;text-rendering:optimizeLegibility}
+.sheet{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden}
+.sheet>*{flex:none}
+.r-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.75fr);align-items:start}
+.r-ing ul,.r-method ol,.r-tips ul,.toc{list-style:none}
+.r-ing li,.r-method li,.toc li{break-inside:avoid}
+.r-meta{display:flex;flex-wrap:wrap}
+.r-meta div{display:flex;flex-direction:column}
+.r-nutri dl{display:flex;flex-wrap:wrap}
+.r-foot,.folio-row{margin-top:auto}
+.q,.r-meta dd,.folio,.toc-n{font-variant-numeric:lining-nums tabular-nums}
+.q{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.fr{white-space:nowrap;font-variant-numeric:lining-nums}
+.fr sup,.fr sub{font-size:.62em;line-height:0;position:relative}
+.fr sup{vertical-align:baseline;top:-.52em}
+.fr sub{vertical-align:baseline;top:0}
+.fr .fs{display:inline-block;margin:0 .02em;font-size:.86em}
+.r-seal,.deco{display:none}
+.r-scaled{display:block;font-size:.72em;opacity:.8;white-space:nowrap}
+.cover .sheet{align-items:center;justify-content:center;text-align:center}
+.toc li{display:flex;align-items:baseline;gap:.5em}
+.toc-dots{flex:1 1 auto;min-width:1.5em;border-bottom:.12em dotted currentColor;opacity:.45;transform:translateY(-.25em)}
+.toc-n{flex:none}
+.notes-lines{flex:1 1 auto !important}
+.paper-4x6 .r-ing ul{columns:2}
+.paper-4x6 .r-method ol{columns:2}
+.paper-4x6 .r-body{display:block}
+@media print{
+  html,body{width:var(--page-w)}
+  body,body.is-preview{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+  .preview figcaption{display:none}
+  .preview{display:block}
+}
+
+.theme-washoku{background-color:#f6f2e9;color:#1d1d1f;font-family:"Shippori Mincho","Noto Naskh Arabic","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;line-height:1.55;
+  background-image:repeating-linear-gradient(83deg,rgba(120,100,60,.035) 0 .25mm,transparent .25mm 2.9mm),repeating-linear-gradient(-71deg,rgba(120,100,60,.03) 0 .2mm,transparent .2mm 4.3mm),radial-gradient(ellipse at 20% 15%,rgba(255,255,255,.55),transparent 60%)}
+.theme-washoku .sheet{padding:calc(var(--pk)*15mm) calc(var(--pk)*14mm) calc(var(--pk)*11mm);padding-inline-end:calc(var(--pk)*25mm)}
+.theme-washoku .deco-a{display:block;position:absolute;top:calc(var(--pk)*30mm);bottom:calc(var(--pk)*14mm);inset-inline-end:calc(var(--pk)*15.5mm);width:.25mm;background:rgba(29,29,31,.22)}
+.theme-washoku .r-seal{display:grid;place-items:center;position:absolute;top:calc(var(--pk)*13mm);inset-inline-end:calc(var(--pk)*10mm);width:calc(var(--pk)*11.5mm);height:calc(var(--pk)*11.5mm);
+  background:#c23b2d;color:#f6f2e9;font-family:"Shippori Mincho","Noto Naskh Arabic","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;font-weight:800;font-size:calc(var(--pk)*6.4mm);line-height:1;border-radius:calc(var(--pk)*1.3mm);
+  box-shadow:inset 0 0 0 calc(var(--pk)*.55mm) #c23b2d,inset 0 0 0 calc(var(--pk)*.85mm) #f6f2e9;transform:rotate(-3deg);text-transform:uppercase}
+.theme-washoku[dir=rtl] .r-cat{right:auto;left:calc(var(--pk)*12.3mm)}
+.theme-washoku .r-cat{position:absolute;top:calc(var(--pk)*30mm);right:calc(var(--pk)*12.3mm);writing-mode:vertical-rl;font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.72em;font-weight:500;letter-spacing:.32em;color:#243a5e;background:#f6f2e9;padding:.6em 0;max-height:calc(var(--h) - var(--pk) * 50mm);overflow:hidden}
+.theme-washoku .r-title{font-weight:600;font-size:calc(var(--tk)*2.5em);line-height:1.18;letter-spacing:.03em;text-wrap:balance}
+.theme-washoku .r-sub{font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.84em;letter-spacing:.14em;color:#243a5e;margin-top:.55em}
+.theme-washoku .r-head::after{content:"";display:block;width:2.4em;height:.5mm;background:#c23b2d;margin-top:1em}
+.theme-washoku .r-head-small::after{margin-top:.5em}
+.theme-washoku .r-story{margin-top:1.05em;line-height:1.85;color:#3b3b3e;font-size:.97em}
+.theme-washoku .r-story p+p{margin-top:.5em}
+.theme-washoku .r-meta{margin-top:1.15em;border-top:.25mm solid rgba(29,29,31,.22);border-bottom:.25mm solid rgba(29,29,31,.22);padding:.55em 0;gap:.4em 0}
+.theme-washoku .r-meta div{padding:0 1.1em;border-inline-start:.25mm solid rgba(29,29,31,.22)}
+.theme-washoku .r-meta div:first-child{border:0;padding-inline-start:0}
+.theme-washoku .r-meta dt{font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.6em;font-weight:500;letter-spacing:.24em;color:#243a5e}
+.theme-washoku .r-meta dd{font-size:1.08em;font-weight:600}
+.theme-washoku .r-meta .fan{font-weight:400;font-size:.8em}
+.theme-washoku .r-body{margin-top:1.3em;column-gap:calc(var(--pk)*8mm)}
+.theme-washoku .r-h{display:flex;align-items:center;gap:.7em;font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.7em;font-weight:700;letter-spacing:.34em;color:#243a5e;margin-bottom:.4em}
+.theme-washoku .r-h::after{content:"";flex:1 1 auto;height:.25mm;background:rgba(29,29,31,.22)}
+.theme-washoku .r-sec{font-size:.88em;font-weight:600;color:#c23b2d;margin:.8em 0 .1em;letter-spacing:.05em}
+.theme-washoku .r-ing li{display:flex;align-items:baseline;gap:.6em;padding:.32em 0;border-bottom:.2mm dotted rgba(29,29,31,.22);line-height:1.35}
+.theme-washoku .r-ing .it{flex:1 1 auto;order:0}
+.theme-washoku .r-ing .qu{order:1;flex:none;text-align:end;font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.86em;font-weight:500;color:#243a5e;max-width:45%}
+.theme-washoku .r-ing .nt{font-size:.86em;color:#5b5b60}
+.theme-washoku .r-method li{display:grid;grid-template-columns:2em minmax(0,1fr);margin-bottom:.55em}
+.theme-washoku .r-method .n{display:grid;place-items:center;width:1.55em;height:1.55em;border:.25mm solid #243a5e;border-radius:50%;font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.74em;font-weight:500;color:#243a5e;margin-top:.2em}
+.theme-washoku .r-method p{line-height:1.75}
+.theme-washoku .r-tips{margin-top:1.1em;padding:.75em 1em;background:rgba(36,58,94,.05);border-inline-start:.6mm solid #c23b2d}
+.theme-washoku .r-tips li{line-height:1.65;font-size:.95em}
+.theme-washoku .r-tips li+li{margin-top:.25em}
+.theme-washoku .r-nutri{margin-top:1em}
+.theme-washoku .r-nutri dl{gap:.2em 1.3em}
+.theme-washoku .r-nutri div{display:flex;gap:.45em;align-items:baseline}
+.theme-washoku .r-nutri dt{font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.7em;letter-spacing:.1em;color:#243a5e}
+.theme-washoku .r-foot{padding-top:1.6em;font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.74em;letter-spacing:.06em;color:#4a4a4f;background:linear-gradient(rgba(29,29,31,.22),rgba(29,29,31,.22)) 0 .8em/100% .25mm no-repeat}
+.theme-washoku .r-source{font-family:"Shippori Mincho","Noto Naskh Arabic","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;font-size:1.25em;letter-spacing:.02em;color:#1d1d1f}
+.theme-washoku .r-note{margin-top:.3em}
+.theme-washoku .folio{display:flex;justify-content:space-between;gap:1em;margin-top:.5em;letter-spacing:.2em}
+.theme-washoku .folio-n{color:#c23b2d;font-weight:700}
+.theme-washoku.cover .sheet{padding:calc(var(--pk)*20mm)}
+.theme-washoku.cover .r-seal{position:static;width:calc(var(--pk)*22mm);height:calc(var(--pk)*22mm);font-size:calc(var(--pk)*13mm);margin-bottom:calc(var(--pk)*12mm);transform:rotate(-3deg);box-shadow:inset 0 0 0 calc(var(--pk)*1mm) #c23b2d,inset 0 0 0 calc(var(--pk)*1.6mm) #f6f2e9}
+.theme-washoku.cover .deco-a{top:calc(var(--pk)*14mm);bottom:auto;height:calc(var(--pk)*40mm);inset-inline-end:50%}
+.theme-washoku .c-title{font-weight:600;font-size:calc(var(--tk)*3.2em);line-height:1.2;letter-spacing:.06em;text-wrap:balance}
+.theme-washoku .c-sub{font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.95em;letter-spacing:.24em;color:#243a5e;margin-top:1em}
+.theme-washoku .c-rule{display:block;width:2.4em;height:.6mm;background:#c23b2d;margin:1.6em auto}
+.theme-washoku .c-by{font-size:1.05em;letter-spacing:.12em}
+.theme-washoku.contents .sheet,.theme-washoku.notes .sheet{padding-inline-end:calc(var(--pk)*14mm)}
+.theme-washoku .k-title{display:flex;align-items:center;gap:.8em;font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.9em;font-weight:700;letter-spacing:.4em;color:#243a5e;margin-bottom:1.4em}
+.theme-washoku .k-title::after{content:"";flex:1 1 auto;height:.25mm;background:rgba(29,29,31,.22)}
+.theme-washoku .k-intro{line-height:1.85;color:#3b3b3e;margin-bottom:1.5em}
+.theme-washoku .k-intro p+p{margin-top:.5em}
+.theme-washoku .toc li{padding:.5em 0;font-size:1.04em}
+.theme-washoku .toc-title{font-weight:600}
+.theme-washoku .toc-cat{font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.62em;letter-spacing:.2em;color:#243a5e;margin-inline-start:1em}
+.theme-washoku .toc-n{font-family:"Zen Kaku Gothic New","Noto Naskh Arabic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:.85em;color:#c23b2d;font-weight:700}
+.theme-washoku .notes-lines{border:.3mm solid rgba(194,59,45,.35);background-image:linear-gradient(to right,rgba(194,59,45,.28) .2mm,transparent .2mm),linear-gradient(to bottom,rgba(194,59,45,.28) .2mm,transparent .2mm);background-size:calc(var(--k)*7mm) calc(var(--k)*7mm)}
+
+</style>
+</head>
+<body>
+<section class="page recipe theme-washoku paper-a5" lang="en" dir="ltr" style="--w:148mm;--h:210mm;--k:1;--tk:1;--pk:1"><div class="sheet"><span class="r-seal" aria-hidden="true">M</span><span class="deco deco-a" aria-hidden="true"></span><span class="deco deco-b" aria-hidden="true"></span>
+<header class="r-head">
+<p class="r-cat" dir="auto">Donburi · 丼もの</p><h1 class="r-title" dir="auto">Mrs. Hayashi&#39;s Oyakodon</h1>
+<p class="r-sub" dir="auto">親子丼 · chicken and egg simmered in dashi, over rice</p></header>
+<div class="r-story"><p dir="auto">Mrs. Hayashi cooked one bowl at a time in a small oyakodon pan with an upright handle. The egg goes in twice, so part of it stays soft and silky on top.</p></div>
+<dl class="r-meta"><div class="m-serves"><dt>Serves</dt><dd>2</dd></div><div class="m-prep"><dt>Prep</dt><dd>10 min</dd></div><div class="m-cook"><dt>Cook</dt><dd>15 min</dd></div><div class="m-total"><dt>Total</dt><dd>25 min</dd></div></dl>
+<div class="r-body"><section class="r-ing"><h2 class="r-h">Ingredients</h2>
+<h3 class="r-sec" dir="auto">Simmering broth</h3><ul><li><span class="qu"><span class="q">240</span> <span class="u" dir="auto">ml</span></span> <span class="it" dir="auto"><span class="i">dashi</span><span class="nt">, 出汁</span></span></li><li><span class="qu"><span class="q">2</span> <span class="u" dir="auto">tbsp</span></span> <span class="it" dir="auto"><span class="i">soy sauce</span></span></li><li><span class="qu"><span class="q">2</span> <span class="u" dir="auto">tbsp</span></span> <span class="it" dir="auto"><span class="i">mirin</span></span></li><li><span class="qu"><span class="q">1</span> <span class="u" dir="auto">tbsp</span></span> <span class="it" dir="auto"><span class="i">sugar</span></span></li></ul>
+<h3 class="r-sec" dir="auto">The bowl</h3><ul><li><span class="qu"><span class="q">250</span> <span class="u" dir="auto">g</span></span> <span class="it" dir="auto"><span class="i">boneless chicken thigh</span><span class="nt">, bite-size pieces</span></span></li><li><span class="qu"><span class="q"><span class="fr"><sup>1</sup><span class="fs">/</span><sub>2</sub></span></span></span> <span class="it" dir="auto"><span class="i">onion</span><span class="nt">, thinly sliced</span></span></li><li><span class="qu"><span class="q">3</span></span> <span class="it" dir="auto"><span class="i">eggs</span><span class="nt">, lightly beaten</span></span></li><li><span class="qu"><span class="q">2</span></span> <span class="it" dir="auto"><span class="i">bowls of hot rice</span></span></li><li><span class="qu"></span> <span class="it" dir="auto"><span class="i">mitsuba or scallion</span><span class="nt">, 三つ葉, to finish</span></span></li></ul></section>
+<section class="r-method"><h2 class="r-h">Method</h2>
+<ol><li><span class="n">1</span><p dir="auto">Bring the dashi, soy sauce, mirin and sugar to a simmer in a small pan.</p></li><li><span class="n">2</span><p dir="auto">Add the onion and simmer 3 minutes, until soft.</p></li><li><span class="n">3</span><p dir="auto">Add the chicken in one layer. Simmer 5 to 6 minutes, turning once, until cooked through.</p></li><li><span class="n">4</span><p dir="auto">Pour two thirds of the egg over the chicken in a slow circle. Cover for 1 minute.</p></li><li><span class="n">5</span><p dir="auto">Add the rest of the egg, cover again and turn off the heat. Wait 30 seconds.</p></li><li><span class="n">6</span><p dir="auto">Slide everything onto the rice with its broth. Scatter the mitsuba on top.</p></li></ol></section></div>
+<aside class="r-tips"><h2 class="r-h">Tips</h2><ul><li dir="auto">Do not stir the egg. The layers are the point.</li><li dir="auto">Leftover roast chicken works; add it with the first pour of egg.</li></ul></aside>
+<footer class="r-foot"><p class="r-source" dir="auto">From Mrs. Hayashi Michiko, Kanazawa, as taught to her neighbour&#39;s children.</p></footer>
+</div></section>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.page').forEach(function(p){var b=p.querySelector('.sheet');var s=1;p.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.5){s=Math.round((s-0.02)*100)/100;p.style.setProperty('--scale',String(s));}p.setAttribute('data-scale',String(s));if(s<min)min=s;if(b&&b.scrollHeight>b.clientHeight+1)bad++;});var r=document.documentElement;r.setAttribute('data-fit',bad?'overflow':'ok');r.setAttribute('data-min-scale',String(min));}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

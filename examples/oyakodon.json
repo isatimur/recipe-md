@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/recipe-md.schema.json",
+  "title": "Mrs. Hayashi's Oyakodon",
+  "subtitle": "親子丼 · chicken and egg simmered in dashi, over rice",
+  "category": "Donburi · 丼もの",
+  "intro": "Mrs. Hayashi cooked one bowl at a time in a small oyakodon pan with an upright handle. The egg goes in twice, so part of it stays soft and silky on top.",
+  "servings": 2,
+  "times": { "prep": 10, "cook": 15 },
+  "ingredients": [
+    {
+      "section": "Simmering broth",
+      "items": [
+        { "quantity": 240, "unit": "ml", "item": "dashi", "note": "出汁" },
+        { "quantity": 2, "unit": "tbsp", "item": "soy sauce" },
+        { "quantity": 2, "unit": "tbsp", "item": "mirin" },
+        { "quantity": 1, "unit": "tbsp", "item": "sugar" }
+      ]
+    },
+    {
+      "section": "The bowl",
+      "items": [
+        { "quantity": 250, "unit": "g", "item": "boneless chicken thigh", "note": "bite-size pieces" },
+        { "quantity": "1/2", "item": "onion", "note": "thinly sliced" },
+        { "quantity": 3, "item": "eggs", "note": "lightly beaten" },
+        { "quantity": 2, "item": "bowls of hot rice" },
+        { "item": "mitsuba or scallion", "note": "三つ葉, to finish" }
+      ]
+    }
+  ],
+  "method": [
+    "Bring the dashi, soy sauce, mirin and sugar to a simmer in a small pan.",
+    "Add the onion and simmer 3 minutes, until soft.",
+    "Add the chicken in one layer. Simmer 5 to 6 minutes, turning once, until cooked through.",
+    "Pour two thirds of the egg over the chicken in a slow circle. Cover for 1 minute.",
+    "Add the rest of the egg, cover again and turn off the heat. Wait 30 seconds.",
+    "Slide everything onto the rice with its broth. Scatter the mitsuba on top."
+  ],
+  "tips": [
+    "Do not stir the egg. The layers are the point.",
+    "Leftover roast chicken works; add it with the first pour of egg."
+  ],
+  "source": "From Mrs. Hayashi Michiko, Kanazawa, as taught to her neighbour's children.",
+  "lang": "en",
+  "theme": "washoku"
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Recipe social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    color: #fff; font-family: "Instrument Sans", system-ui, sans-serif; position: relative;
+    background:
+      repeating-linear-gradient(0deg, rgba(255,255,255,.06) 0 14px, transparent 14px 28px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 14px, transparent 14px 28px),
+      #1f3d31;
+  }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { display: flex; align-items: center; gap: 14px; font: 500 26px/1 "IBM Plex Mono", ui-monospace, monospace; color: #f0b429; }
+  .name img { width: 44px; height: 44px; border-radius: 10px; box-shadow: 0 0 0 2px rgba(255,255,255,.18); }
+  h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 112px; line-height: .95; letter-spacing: -.01em; }
+  p { font-family: "Instrument Serif", Georgia, serif; font-size: 38px; line-height: 1.15; color: #dbe6de; max-width: 580px; }
+  p em { color: #f0b429; }
+  .tags { font: 500 19px/1 "IBM Plex Mono", ui-monospace, monospace; display: flex; gap: 12px; margin-top: 6px; }
+  .tags span { background: rgba(0,0,0,.24); padding: 9px 14px; border-radius: 999px; }
+  .card { position: absolute; width: 300px; box-shadow: 0 2px 4px rgba(0,0,0,.2), 0 30px 60px rgba(0,0,0,.4); }
+  .c1 { right: 330px; top: 92px; transform: rotate(-8deg); }
+  .c2 { right: 40px; top: 50px; transform: rotate(7deg); }
+  .c3 { right: 175px; top: 120px; transform: rotate(-1.5deg); }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name"><img src="../../site/favicon.svg" alt="">recipe-md</div>
+    <h1>Recipe</h1>
+    <p>Turn a recipe in your head into a card you can print, share or bind into a <em>family cookbook</em>.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="card c1" src="../../site/shots/seventies.jpg" alt="">
+  <img class="card c2" src="../../site/shots/washoku.jpg" alt="">
+  <img class="card c3" src="../../site/shots/grandma.jpg" alt="">
+</body>
+</html>

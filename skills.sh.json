@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Recipe",
+      "description": "Turn a recipe in your head into a card you can print, share or bind into a family cookbook.",
+      "skills": ["recipe-md"]
+    }
+  ]
+}

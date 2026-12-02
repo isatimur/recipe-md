@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>recipe-md</title>
+  <rect width="64" height="64" rx="14" fill="#1f3d31"/>
+  <g transform="rotate(-7 32 32)">
+    <rect x="11" y="15" width="42" height="34" rx="2.5" fill="#fbfaf6"/>
+    <path d="M11 24.5h42" stroke="#c8402a" stroke-width="2.4"/>
+    <path d="M17 32h30M17 38.5h30M17 45h18" stroke="#7fa7d6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <circle cx="47" cy="46" r="10" fill="#f0b429"/>
+  <text x="47" y="51.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="15" fill="#1b1607">½</text>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "recipe-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn a recipe in your head into a card you can print, share or bind into a family cookbook. Install via /plugin marketplace add isatimur/recipe-md or npx skills add isatimur/recipe-md.",
+  "plugins": [
+    {
+      "name": "recipe-md",
+      "source": "./",
+      "description": "recipe-md skill: a recipe you tell it → JSON → validate → theme previews → a print-ready card or family cookbook. Exact-fraction scaling and metric/US conversion.",
+      "homepage": "https://isatimur.github.io/recipe-md/",
+      "license": "MIT",
+      "keywords": ["recipe", "cookbook", "print", "pdf", "agent-skill"]
+    }
+  ]
+}

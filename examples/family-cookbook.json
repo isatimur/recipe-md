@@ -1,0 +1,17 @@
+{
+  "$schema": "../schema/recipe-md.schema.json",
+  "title": "Around Our Table",
+  "subtitle": "Recipes from six kitchens, in the words of the people who cooked them",
+  "by": "The Moreira-Haddad family",
+  "intro": "Some of these recipes were written on cards, some in notebooks, and one was dictated over the phone. We kept each one in its own language.",
+  "recipes": [
+    "arroz-doce.json",
+    "maqluba.json",
+    "skillet-cornbread.json",
+    "oyakodon.json",
+    "pierogi-ruskie.json",
+    "dal-tadka.json"
+  ],
+  "theme": "farmhouse",
+  "paper": "a5"
+}

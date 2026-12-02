@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-PT" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arroz doce da Avó Lurdes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&amp;display=swap">
+<style>
+@page{size:148mm 210mm;margin:0}
+:root{--page-w:148mm;--page-h:210mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d6d3cc;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:36px;padding:40px 16px}
+body.is-preview{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:40px}
+.preview{display:flex;flex-direction:column;align-items:center;gap:20px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c;order:-1}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;font-size:calc(var(--k) * var(--scale, 1) * 9.4pt);
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.16);overflow-wrap:break-word;font-kerning:normal;text-rendering:optimizeLegibility}
+.sheet{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden}
+.sheet>*{flex:none}
+.r-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.75fr);align-items:start}
+.r-ing ul,.r-method ol,.r-tips ul,.toc{list-style:none}
+.r-ing li,.r-method li,.toc li{break-inside:avoid}
+.r-meta{display:flex;flex-wrap:wrap}
+.r-meta div{display:flex;flex-direction:column}
+.r-nutri dl{display:flex;flex-wrap:wrap}
+.r-foot,.folio-row{margin-top:auto}
+.q,.r-meta dd,.folio,.toc-n{font-variant-numeric:lining-nums tabular-nums}
+.q{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.fr{white-space:nowrap;font-variant-numeric:lining-nums}
+.fr sup,.fr sub{font-size:.62em;line-height:0;position:relative}
+.fr sup{vertical-align:baseline;top:-.52em}
+.fr sub{vertical-align:baseline;top:0}
+.fr .fs{display:inline-block;margin:0 .02em;font-size:.86em}
+.r-seal,.deco{display:none}
+.r-scaled{display:block;font-size:.72em;opacity:.8;white-space:nowrap}
+.cover .sheet{align-items:center;justify-content:center;text-align:center}
+.toc li{display:flex;align-items:baseline;gap:.5em}
+.toc-dots{flex:1 1 auto;min-width:1.5em;border-bottom:.12em dotted currentColor;opacity:.45;transform:translateY(-.25em)}
+.toc-n{flex:none}
+.notes-lines{flex:1 1 auto !important}
+.paper-4x6 .r-ing ul{columns:2}
+.paper-4x6 .r-method ol{columns:2}
+.paper-4x6 .r-body{display:block}
+@media print{
+  html,body{width:var(--page-w)}
+  body,body.is-preview{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+  .preview figcaption{display:none}
+  .preview{display:block}
+}
+
+.theme-seventies{background:#fbf2de;color:#3a2316;font-family:"Fraunces","Noto Naskh Arabic","Zen Maru Gothic",Georgia,serif;font-variation-settings:"SOFT" 100,"WONK" 0;line-height:1.42}
+.theme-seventies .sheet{padding:calc(var(--pk)*17mm) calc(var(--pk)*12mm) calc(var(--pk)*12mm)}
+.theme-seventies .deco-a{display:block;position:absolute;top:0;left:0;right:0;height:calc(var(--pk)*7.5mm);background:linear-gradient(to bottom,#cf5a1d 0 33.4%,#e2a62e 33.4% 66.7%,#77822f 66.7% 100%)}
+.theme-seventies .deco-b{display:block;position:absolute;bottom:0;left:0;right:0;height:calc(var(--pk)*4.2mm);background:linear-gradient(to bottom,#cf5a1d 0 33.4%,#e2a62e 33.4% 66.7%,#77822f 66.7% 100%);transform:scaleY(-1)}
+.theme-seventies .r-cat{display:inline-block;background:#77822f;color:#fbf2de;font-size:.7em;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:.35em 1em .3em;border-radius:99em;margin-bottom:.7em}
+.theme-seventies .r-title{font-family:"Fraunces","Lalezar","Zen Maru Gothic",Cooper,"Cooper Black",Georgia,serif;font-weight:900;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;font-size:calc(var(--tk)*3em);line-height:.95;letter-spacing:-.01em;color:#cf5a1d;text-shadow:.055em .055em 0 #e2a62e;text-wrap:balance}
+.theme-seventies .r-sub{font-style:italic;font-size:1.2em;margin-top:.35em;font-weight:500}
+.theme-seventies .r-story{margin-top:.95em;line-height:1.5}
+.theme-seventies .r-story p+p{margin-top:.45em}
+.theme-seventies .r-meta{margin-top:1.05em;background:#e2a62e;border-radius:1.1em;padding:.5em .9em;gap:.3em 0}
+.theme-seventies .r-meta div{padding:0 .9em;border-inline-start:.4mm solid rgba(58,35,22,.25)}
+.theme-seventies .r-meta div:first-child{border:0;padding-inline-start:0}
+.theme-seventies .r-meta dt{font-size:.62em;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.theme-seventies .r-meta dd{font-weight:800;font-size:1.12em;font-variation-settings:"SOFT" 100,"opsz" 30}
+.theme-seventies .r-meta .fan{font-weight:400;font-style:italic;font-size:.8em}
+.theme-seventies .r-scaled{font-weight:400;font-style:italic}
+.theme-seventies .r-body{margin-top:1.15em;column-gap:calc(var(--pk)*6mm)}
+.theme-seventies .r-ing{background:rgba(226,166,46,.2);border-radius:1.2em;padding:.85em 1em 1em}
+.theme-seventies .r-h{font-family:"Fraunces","Lalezar","Zen Maru Gothic",Cooper,"Cooper Black",Georgia,serif;font-weight:800;font-style:italic;font-variation-settings:"SOFT" 100,"opsz" 60;font-size:1.4em;line-height:1.1;color:#cf5a1d;margin-bottom:.3em}
+.theme-seventies .r-sec{font-size:.68em;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#77822f;margin:.75em 0 .15em}
+.theme-seventies .r-ing li{padding:.17em 0;line-height:1.3}
+.theme-seventies .r-ing .qu{font-weight:800}
+.theme-seventies .r-ing .nt{font-style:italic}
+.theme-seventies .r-method{padding-top:.85em}
+.theme-seventies .r-method li{display:grid;grid-template-columns:2em minmax(0,1fr);align-items:start;margin-bottom:.6em}
+.theme-seventies .r-method .n{display:grid;place-items:center;width:1.45em;height:1.45em;border-radius:50%;background:#cf5a1d;color:#fbf2de;font-weight:800;font-size:.9em;line-height:1}
+.theme-seventies .r-tips{margin-top:1em;border:.5mm dashed #77822f;border-radius:1.1em;padding:.7em 1em}
+.theme-seventies .r-tips .r-h{font-size:1.1em;color:#77822f}
+.theme-seventies .r-tips li+li{margin-top:.25em}
+.theme-seventies .r-nutri{margin-top:.9em}
+.theme-seventies .r-nutri .r-h{font-size:1em}
+.theme-seventies .r-nutri dl{gap:.3em .5em}
+.theme-seventies .r-nutri div{display:flex;gap:.35em;align-items:baseline;background:rgba(119,130,47,.14);padding:.15em .7em;border-radius:99em}
+.theme-seventies .r-nutri dt{font-size:.8em}
+.theme-seventies .r-nutri dd{font-weight:800}
+.theme-seventies .r-foot{padding-top:1em;text-align:center}
+.theme-seventies .r-source{font-style:italic;font-weight:500;font-size:1.02em}
+.theme-seventies .r-note{font-size:.74em;margin-top:.3em;opacity:.8}
+.theme-seventies .folio{display:flex;justify-content:center;align-items:center;gap:.8em;margin-top:.6em;font-size:.74em;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.theme-seventies .folio-n{display:grid;place-items:center;min-width:2.2em;height:2.2em;border-radius:50%;background:#cf5a1d;color:#fbf2de;letter-spacing:0;font-size:1.1em;order:-1}
+.theme-seventies.cover .sheet{justify-content:flex-start;padding-top:calc(var(--pk)*30mm)}
+.theme-seventies.cover .deco-b{height:52%;transform:none;background:radial-gradient(circle at 50% 100%,#fbf2de 0 19%,#e2a62e 19% 33%,#cf5a1d 33% 47%,#3a2316 47% 61%,#77822f 61% 75%,transparent 75%)}
+.theme-seventies .c-title{font-family:"Fraunces","Lalezar","Zen Maru Gothic",Cooper,"Cooper Black",Georgia,serif;font-weight:900;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;font-size:calc(var(--tk)*4.4em);line-height:.92;color:#cf5a1d;text-shadow:.05em .05em 0 #e2a62e;text-wrap:balance}
+.theme-seventies .c-sub{font-style:italic;font-size:1.4em;margin-top:.5em;font-weight:500}
+.theme-seventies .c-rule{display:block;width:calc(var(--pk)*22mm);height:calc(var(--pk)*5mm);margin:1.2em auto;border-radius:99em;background:linear-gradient(to bottom,#cf5a1d 0 33.4%,#e2a62e 33.4% 66.7%,#77822f 66.7% 100%)}
+.theme-seventies .c-by{display:inline-block;background:#77822f;color:#fbf2de;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8em;padding:.45em 1.2em;border-radius:99em}
+.theme-seventies .k-title{font-family:"Fraunces","Lalezar","Zen Maru Gothic",Cooper,"Cooper Black",Georgia,serif;font-weight:900;font-style:italic;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:calc(var(--tk)*2.6em);color:#cf5a1d;text-shadow:.05em .05em 0 #e2a62e;margin-bottom:.6em}
+.theme-seventies .k-intro{margin-bottom:1.2em;line-height:1.5;font-style:italic}
+.theme-seventies .k-intro p+p{margin-top:.45em}
+.theme-seventies .toc li{padding:.45em 0;font-size:1.08em}
+.theme-seventies .toc-title{font-weight:700}
+.theme-seventies .toc-cat{display:block;font-size:.6em;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#77822f}
+.theme-seventies .toc-n{display:grid;place-items:center;min-width:1.9em;height:1.9em;border-radius:50%;background:#e2a62e;font-weight:800;font-size:.9em}
+.theme-seventies .notes-lines{margin-top:.4em;border-radius:1.2em;background:rgba(226,166,46,.16) repeating-linear-gradient(to bottom,transparent 0 calc(var(--k)*8mm - .3mm),rgba(58,35,22,.22) calc(var(--k)*8mm - .3mm) calc(var(--k)*8mm));background-clip:padding-box}
+
+</style>
+</head>
+<body>
+<section class="page recipe theme-seventies paper-a5" lang="pt-PT" dir="ltr" style="--w:148mm;--h:210mm;--k:1;--tk:1;--pk:1"><div class="sheet"><span class="r-seal" aria-hidden="true">A</span><span class="deco deco-a" aria-hidden="true"></span><span class="deco deco-b" aria-hidden="true"></span>
+<header class="r-head">
+<p class="r-cat" dir="auto">Sobremesa · Beira Alta</p><h1 class="r-title" dir="auto">Arroz doce da Avó Lurdes</h1>
+<p class="r-sub" dir="auto">Arroz cozido devagar em leite, com limão e canela</p></header>
+<div class="r-story"><p dir="auto">A avó fazia-o aos domingos, numa panela de alumínio que ainda temos. Mexia sempre com a mesma colher de pau e nunca saía do fogão. Dizia que o arroz doce não gosta de pressa.</p></div>
+<dl class="r-meta"><div class="m-serves"><dt>Doses</dt><dd>6</dd></div><div class="m-prep"><dt>Preparação</dt><dd>10 min</dd></div><div class="m-cook"><dt>Cozedura</dt><dd>50 min</dd></div><div class="m-rest"><dt>Repouso</dt><dd>1 h</dd></div><div class="m-total"><dt>Total</dt><dd>2 h</dd></div></dl>
+<div class="r-body"><section class="r-ing"><h2 class="r-h">Ingredientes</h2>
+<ul><li><span class="qu"><span class="q">1</span> <span class="u" dir="auto">l</span></span> <span class="it" dir="auto"><span class="i">leite gordo</span></span></li><li><span class="qu"><span class="q">200</span> <span class="u" dir="auto">g</span></span> <span class="it" dir="auto"><span class="i">arroz carolino</span></span></li><li><span class="qu"><span class="q">200</span> <span class="u" dir="auto">g</span></span> <span class="it" dir="auto"><span class="i">açúcar</span></span></li><li><span class="qu"><span class="q">500</span> <span class="u" dir="auto">ml</span></span> <span class="it" dir="auto"><span class="i">água</span></span></li><li><span class="qu"><span class="q">1</span></span> <span class="it" dir="auto"><span class="i">casca de limão</span><span class="nt">, só a parte amarela</span></span></li><li><span class="qu"><span class="q">1</span></span> <span class="it" dir="auto"><span class="i">pau de canela</span></span></li><li><span class="qu"><span class="q">4</span></span> <span class="it" dir="auto"><span class="i">gemas de ovo</span></span></li><li><span class="qu"></span> <span class="it" dir="auto"><span class="i">sal</span><span class="nt">, uma pitada</span></span></li><li><span class="qu"></span> <span class="it" dir="auto"><span class="i">canela em pó</span><span class="nt">, para decorar</span></span></li></ul></section>
+<section class="r-method"><h2 class="r-h">Modo de fazer</h2>
+<ol><li><span class="n">1</span><p dir="auto">Leve a água ao lume com o sal, a casca de limão e o pau de canela. Quando ferver, junte o arroz e deixe cozer até a água quase desaparecer.</p></li><li><span class="n">2</span><p dir="auto">Aqueça o leite noutra panela. Junte-o ao arroz aos poucos, uma concha de cada vez, sempre a mexer.</p></li><li><span class="n">3</span><p dir="auto">Deixe cozer em lume brando cerca de 35 minutos, até o arroz ficar macio e cremoso.</p></li><li><span class="n">4</span><p dir="auto">Junte o açúcar e mexa até derreter. Retire a casca de limão e o pau de canela.</p></li><li><span class="n">5</span><p dir="auto">Bata as gemas com duas colheres do arroz quente. Junte ao tacho fora do lume e mexa bem. Volte ao lume um minuto, sem deixar ferver.</p></li><li><span class="n">6</span><p dir="auto">Deite em travessas e deixe arrefecer. Desenhe a canela por cima com os dedos, como a avó fazia.</p></li></ol></section></div>
+<aside class="r-tips"><h2 class="r-h">Dicas</h2><ul><li dir="auto">Use arroz carolino: fica mais cremoso do que o agulha.</li><li dir="auto">Se engrossar demasiado ao arrefecer, junte um pouco de leite quente.</li></ul></aside>
+<footer class="r-foot"><p class="r-source" dir="auto">Da Avó Lurdes, Viseu. Escrita à mão num caderno de 1974.</p></footer>
+</div></section>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.page').forEach(function(p){var b=p.querySelector('.sheet');var s=1;p.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.5){s=Math.round((s-0.02)*100)/100;p.style.setProperty('--scale',String(s));}p.setAttribute('data-scale',String(s));if(s<min)min=s;if(b&&b.scrollHeight>b.clientHeight+1)bad++;});var r=document.documentElement;r.setAttribute('data-fit',bad?'overflow':'ok');r.setAttribute('data-min-scale',String(min));}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

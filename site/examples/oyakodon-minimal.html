@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mrs. Hayashi&#39;s Oyakodon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400&amp;family=JetBrains+Mono:wght@400;600&amp;family=Noto+Sans+JP:wght@400;700&amp;display=swap">
+<style>
+@page{size:148mm 210mm;margin:0}
+:root{--page-w:148mm;--page-h:210mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d6d3cc;min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:36px;padding:40px 16px}
+body.is-preview{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:40px}
+.preview{display:flex;flex-direction:column;align-items:center;gap:20px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c;order:-1}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;font-size:calc(var(--k) * var(--scale, 1) * 9.4pt);
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.16);overflow-wrap:break-word;font-kerning:normal;text-rendering:optimizeLegibility}
+.sheet{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden}
+.sheet>*{flex:none}
+.r-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.75fr);align-items:start}
+.r-ing ul,.r-method ol,.r-tips ul,.toc{list-style:none}
+.r-ing li,.r-method li,.toc li{break-inside:avoid}
+.r-meta{display:flex;flex-wrap:wrap}
+.r-meta div{display:flex;flex-direction:column}
+.r-nutri dl{display:flex;flex-wrap:wrap}
+.r-foot,.folio-row{margin-top:auto}
+.q,.r-meta dd,.folio,.toc-n{font-variant-numeric:lining-nums tabular-nums}
+.q{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.fr{white-space:nowrap;font-variant-numeric:lining-nums}
+.fr sup,.fr sub{font-size:.62em;line-height:0;position:relative}
+.fr sup{vertical-align:baseline;top:-.52em}
+.fr sub{vertical-align:baseline;top:0}
+.fr .fs{display:inline-block;margin:0 .02em;font-size:.86em}
+.r-seal,.deco{display:none}
+.r-scaled{display:block;font-size:.72em;opacity:.8;white-space:nowrap}
+.cover .sheet{align-items:center;justify-content:center;text-align:center}
+.toc li{display:flex;align-items:baseline;gap:.5em}
+.toc-dots{flex:1 1 auto;min-width:1.5em;border-bottom:.12em dotted currentColor;opacity:.45;transform:translateY(-.25em)}
+.toc-n{flex:none}
+.notes-lines{flex:1 1 auto !important}
+.paper-4x6 .r-ing ul{columns:2}
+.paper-4x6 .r-method ol{columns:2}
+.paper-4x6 .r-body{display:block}
+@media print{
+  html,body{width:var(--page-w)}
+  body,body.is-preview{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+  .preview figcaption{display:none}
+  .preview{display:block}
+}
+
+.theme-minimal{background:#ffffff;color:#111111;font-family:"Schibsted Grotesk","IBM Plex Sans Arabic","Noto Sans JP","Helvetica Neue",Arial,sans-serif;line-height:1.4}
+.theme-minimal .sheet{padding:calc(var(--pk)*12mm) calc(var(--pk)*12mm) calc(var(--pk)*9mm)}
+.theme-minimal .r-head{border-top:calc(var(--pk)*1.3mm) solid #111111;padding-top:.85em}
+.theme-minimal .r-cat{font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-size:.7em;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e0412b;margin-bottom:.9em}
+.theme-minimal .r-title{font-weight:800;font-size:calc(var(--tk)*3.05em);line-height:.96;letter-spacing:-.035em;text-wrap:balance}
+.theme-minimal .r-sub{font-size:1.14em;color:#6a6a6a;margin-top:.5em;letter-spacing:-.01em}
+.theme-minimal .r-head-small{border-top-width:calc(var(--pk)*.8mm);padding-top:.5em}
+.theme-minimal .r-story{margin-top:1.05em;max-width:38em;color:#303030;line-height:1.5}
+.theme-minimal .r-story p+p{margin-top:.45em}
+.theme-minimal .r-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(5.4em,1fr));margin-top:1.25em;border-top:.3mm solid #111111;border-bottom:.3mm solid #111111}
+.theme-minimal .r-meta div{padding:.5em .7em .55em;border-inline-start:.25mm solid #dadada}
+.theme-minimal .r-meta div:first-child{border-inline-start:0;padding-inline-start:0}
+.theme-minimal .r-meta dt{font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-size:.62em;letter-spacing:.08em;text-transform:uppercase;color:#6a6a6a}
+.theme-minimal .r-meta dd{font-weight:700;font-size:1.2em;letter-spacing:-.02em;margin-top:.12em}
+.theme-minimal .r-meta .fan{font-weight:400;font-size:.7em;color:#6a6a6a}
+.theme-minimal .r-body{margin-top:1.4em;column-gap:calc(var(--pk)*8mm)}
+.theme-minimal .r-h{font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-size:.68em;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding-bottom:.55em;border-bottom:.3mm solid #111111}
+.theme-minimal .r-sec{font-weight:700;font-size:.9em;margin:.9em 0 .1em;color:#e0412b}
+.theme-minimal .r-ing li{display:grid;grid-template-columns:5.6em minmax(0,1fr);column-gap:.75em;padding:.36em 0;border-bottom:.2mm solid #dadada;line-height:1.3}
+.theme-minimal .r-ing .qu{font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-size:.86em;font-weight:600;text-align:end;padding-top:.08em}
+.theme-minimal .r-ing .nt{color:#6a6a6a}
+.theme-minimal .r-method li{display:grid;grid-template-columns:2.1em minmax(0,1fr);padding:.5em 0;border-bottom:.2mm solid #dadada}
+.theme-minimal .r-method .n{font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-weight:600;font-size:.86em;color:#e0412b;padding-top:.1em}
+.theme-minimal .r-method p{line-height:1.45}
+.theme-minimal .r-tips{margin-top:1.2em;padding-inline-start:.95em;border-inline-start:calc(var(--pk)*1.1mm) solid #e0412b}
+.theme-minimal .r-tips .r-h{border:0;padding-bottom:.3em}
+.theme-minimal .r-tips li+li{margin-top:.3em}
+.theme-minimal .r-nutri{margin-top:1.1em}
+.theme-minimal .r-nutri dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(6em,1fr));gap:.4em 1em;margin-top:.5em}
+.theme-minimal .r-nutri dt{font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-size:.62em;text-transform:uppercase;letter-spacing:.06em;color:#6a6a6a}
+.theme-minimal .r-nutri dd{font-weight:700}
+.theme-minimal .r-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25em 1.5em;padding-top:1.7em;font-size:.8em;color:#6a6a6a;background:linear-gradient(#111111,#111111) 0 .9em/100% .3mm no-repeat}
+.theme-minimal .r-source{color:#111111;font-weight:600}
+.theme-minimal .r-note{font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-size:.86em}
+.theme-minimal .folio{flex-basis:100%;display:flex;justify-content:space-between;gap:1em;font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-size:.86em;color:#6a6a6a}
+.theme-minimal .folio-n{color:#e0412b;font-weight:600}
+.theme-minimal .folio-row .folio{padding-top:.7em;border-top:.3mm solid #111111;font-size:.7em}
+.theme-minimal.cover .sheet{align-items:flex-start;justify-content:flex-end;text-align:start;padding-bottom:calc(var(--pk)*16mm)}
+.theme-minimal.cover .deco-a{display:block;position:absolute;top:calc(var(--pk)*14mm);inset-inline-end:calc(var(--pk)*14mm);width:38%;aspect-ratio:1;border-radius:50%;background:#e0412b}
+.theme-minimal.cover .deco-b{display:block;position:absolute;top:calc(var(--pk)*14mm);inset-inline-start:calc(var(--pk)*12mm);width:calc(var(--pk)*14mm);height:calc(var(--pk)*1.3mm);background:#111111}
+.theme-minimal .c-title{font-weight:800;font-size:calc(var(--tk)*4.6em);line-height:.92;letter-spacing:-.045em;text-wrap:balance}
+.theme-minimal .c-sub{font-size:1.3em;color:#6a6a6a;margin-top:.6em;letter-spacing:-.01em}
+.theme-minimal .c-rule{display:block;width:calc(var(--pk)*14mm);height:calc(var(--pk)*1.3mm);background:#e0412b;margin:1.8em 0 1em}
+.theme-minimal .c-by{font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-size:.8em;letter-spacing:.06em;text-transform:uppercase}
+.theme-minimal .k-title{font-weight:800;font-size:calc(var(--tk)*2.4em);letter-spacing:-.03em;padding-top:.4em;border-top:calc(var(--pk)*1.3mm) solid #111111;margin-bottom:.8em}
+.theme-minimal .k-intro{max-width:36em;color:#303030;margin-bottom:1.3em;line-height:1.5}
+.theme-minimal .k-intro p+p{margin-top:.45em}
+.theme-minimal .toc{border-top:.3mm solid #111111}
+.theme-minimal .toc li{padding:.55em 0;border-bottom:.2mm solid #dadada;font-size:1.02em}
+.theme-minimal .toc-title{font-weight:600}
+.theme-minimal .toc-cat{display:block;font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;font-size:.62em;letter-spacing:.06em;text-transform:uppercase;color:#6a6a6a;margin-top:.1em}
+.theme-minimal .toc-dots{visibility:hidden}
+.theme-minimal .toc-n{font-family:"JetBrains Mono","IBM Plex Sans Arabic","Noto Sans JP",ui-monospace,Menlo,monospace;color:#e0412b;font-weight:600}
+.theme-minimal .notes-lines{margin-top:.6em;background-image:radial-gradient(#dadada .32mm,transparent .4mm);background-size:calc(var(--k)*5mm) calc(var(--k)*5mm)}
+
+</style>
+</head>
+<body>
+<section class="page recipe theme-minimal paper-a5" lang="en" dir="ltr" style="--w:148mm;--h:210mm;--k:1;--tk:1;--pk:1"><div class="sheet"><span class="r-seal" aria-hidden="true">M</span><span class="deco deco-a" aria-hidden="true"></span><span class="deco deco-b" aria-hidden="true"></span>
+<header class="r-head">
+<p class="r-cat" dir="auto">Donburi · 丼もの</p><h1 class="r-title" dir="auto">Mrs. Hayashi&#39;s Oyakodon</h1>
+<p class="r-sub" dir="auto">親子丼 · chicken and egg simmered in dashi, over rice</p></header>
+<div class="r-story"><p dir="auto">Mrs. Hayashi cooked one bowl at a time in a small oyakodon pan with an upright handle. The egg goes in twice, so part of it stays soft and silky on top.</p></div>
+<dl class="r-meta"><div class="m-serves"><dt>Serves</dt><dd>2</dd></div><div class="m-prep"><dt>Prep</dt><dd>10 min</dd></div><div class="m-cook"><dt>Cook</dt><dd>15 min</dd></div><div class="m-total"><dt>Total</dt><dd>25 min</dd></div></dl>
+<div class="r-body"><section class="r-ing"><h2 class="r-h">Ingredients</h2>
+<h3 class="r-sec" dir="auto">Simmering broth</h3><ul><li><span class="qu"><span class="q">240</span> <span class="u" dir="auto">ml</span></span> <span class="it" dir="auto"><span class="i">dashi</span><span class="nt">, 出汁</span></span></li><li><span class="qu"><span class="q">2</span> <span class="u" dir="auto">tbsp</span></span> <span class="it" dir="auto"><span class="i">soy sauce</span></span></li><li><span class="qu"><span class="q">2</span> <span class="u" dir="auto">tbsp</span></span> <span class="it" dir="auto"><span class="i">mirin</span></span></li><li><span class="qu"><span class="q">1</span> <span class="u" dir="auto">tbsp</span></span> <span class="it" dir="auto"><span class="i">sugar</span></span></li></ul>
+<h3 class="r-sec" dir="auto">The bowl</h3><ul><li><span class="qu"><span class="q">250</span> <span class="u" dir="auto">g</span></span> <span class="it" dir="auto"><span class="i">boneless chicken thigh</span><span class="nt">, bite-size pieces</span></span></li><li><span class="qu"><span class="q"><span class="fr"><sup>1</sup><span class="fs">/</span><sub>2</sub></span></span></span> <span class="it" dir="auto"><span class="i">onion</span><span class="nt">, thinly sliced</span></span></li><li><span class="qu"><span class="q">3</span></span> <span class="it" dir="auto"><span class="i">eggs</span><span class="nt">, lightly beaten</span></span></li><li><span class="qu"><span class="q">2</span></span> <span class="it" dir="auto"><span class="i">bowls of hot rice</span></span></li><li><span class="qu"></span> <span class="it" dir="auto"><span class="i">mitsuba or scallion</span><span class="nt">, 三つ葉, to finish</span></span></li></ul></section>
+<section class="r-method"><h2 class="r-h">Method</h2>
+<ol><li><span class="n">1</span><p dir="auto">Bring the dashi, soy sauce, mirin and sugar to a simmer in a small pan.</p></li><li><span class="n">2</span><p dir="auto">Add the onion and simmer 3 minutes, until soft.</p></li><li><span class="n">3</span><p dir="auto">Add the chicken in one layer. Simmer 5 to 6 minutes, turning once, until cooked through.</p></li><li><span class="n">4</span><p dir="auto">Pour two thirds of the egg over the chicken in a slow circle. Cover for 1 minute.</p></li><li><span class="n">5</span><p dir="auto">Add the rest of the egg, cover again and turn off the heat. Wait 30 seconds.</p></li><li><span class="n">6</span><p dir="auto">Slide everything onto the rice with its broth. Scatter the mitsuba on top.</p></li></ol></section></div>
+<aside class="r-tips"><h2 class="r-h">Tips</h2><ul><li dir="auto">Do not stir the egg. The layers are the point.</li><li dir="auto">Leftover roast chicken works; add it with the first pour of egg.</li></ul></aside>
+<footer class="r-foot"><p class="r-source" dir="auto">From Mrs. Hayashi Michiko, Kanazawa, as taught to her neighbour&#39;s children.</p></footer>
+</div></section>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.page').forEach(function(p){var b=p.querySelector('.sheet');var s=1;p.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.5){s=Math.round((s-0.02)*100)/100;p.style.setProperty('--scale',String(s));}p.setAttribute('data-scale',String(s));if(s<min)min=s;if(b&&b.scrollHeight>b.clientHeight+1)bad++;});var r=document.documentElement;r.setAttribute('data-fit',bad?'overflow':'ok');r.setAttribute('data-min-scale',String(min));}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

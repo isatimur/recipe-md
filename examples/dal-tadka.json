@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/recipe-md.schema.json",
+  "title": "Nani Kamala's Dal Tadka",
+  "subtitle": "Yellow lentils finished with sizzling ghee, cumin and garlic",
+  "category": "Everyday · Lucknow",
+  "intro": "Nani cooked dal every single day and never measured the spices. These amounts come from watching her hands, then checking with her over the phone.",
+  "servings": 4,
+  "times": { "prep": 10, "cook": 40 },
+  "ingredients": [
+    {
+      "section": "Dal",
+      "items": [
+        { "quantity": 1, "unit": "cup", "item": "toor dal", "note": "rinsed until the water runs clear" },
+        { "quantity": 3, "unit": "cups", "item": "water" },
+        { "quantity": "1/2", "unit": "tsp", "item": "ground turmeric" },
+        { "quantity": 1, "unit": "tsp", "item": "salt" },
+        { "quantity": 1, "item": "tomato", "note": "chopped" }
+      ]
+    },
+    {
+      "section": "Tadka",
+      "items": [
+        { "quantity": 2, "unit": "tbsp", "item": "ghee" },
+        { "quantity": 1, "unit": "tsp", "item": "cumin seeds" },
+        { "quantity": 4, "item": "garlic cloves", "note": "sliced" },
+        { "quantity": "2-3", "item": "dried red chillies" },
+        { "quantity": "1/4", "unit": "tsp", "item": "asafoetida" },
+        { "item": "fresh coriander", "note": "to finish" }
+      ]
+    }
+  ],
+  "method": [
+    "Put the dal, water, turmeric and salt in a heavy pot. Bring to a boil and skim off the foam.",
+    "Simmer, half covered, for 30 minutes, until the lentils fall apart. Stir now and then.",
+    "Add the tomato and simmer 5 minutes more. Whisk a little so the dal turns creamy.",
+    "For the tadka, heat the ghee in a small pan until it shimmers. Add the cumin seeds.",
+    "When the cumin crackles, add the garlic and chillies. Fry until the garlic is golden, then add the asafoetida.",
+    "Pour the sizzling tadka over the dal at the table. Finish with coriander."
+  ],
+  "tips": ["Thin the dal with hot water if it thickens as it stands."],
+  "source": "From Kamala Srivastava, Lucknow, by phone, many Sundays in a row.",
+  "lang": "en",
+  "theme": "seventies"
+}

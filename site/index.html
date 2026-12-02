@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe · Turn a recipe in your head into a card you can print, share or bind into a family cookbook</title>
+<meta name="description" content="Turn a recipe in your head into a card you can print, share or bind into a family cookbook. An open-source agent skill and zero-dependency Node CLI: 4×6 cards, A5, A4, Letter, cookbooks, exact-fraction scaling.">
+<link rel="canonical" href="https://isatimur.github.io/recipe-md/">
+<meta name="theme-color" content="#1f3d31">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Recipe · recipe-md">
+<meta property="og:description" content="Turn a recipe in your head into a card you can print, share or bind into a family cookbook.">
+<meta property="og:url" content="https://isatimur.github.io/recipe-md/">
+<meta property="og:image" content="https://isatimur.github.io/recipe-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Recipe: three real recipe cards from recipe-md, in handwriting, Japanese and 1970s themes, beside the tagline.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="recipe-md home"><img src="favicon.svg" width="28" height="28" alt="">recipe-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/recipe-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">An agent skill · free and open source</p>
+        <h1 id="hero-title">Turn a recipe in your head into a card you can print, share or bind into a <em>family cookbook</em>.</h1>
+        <p class="lede">Tell your coding agent how Nani makes her dal. It writes it down, checks every amount, and gives you a card ready for the printer: a 4×6 index card, A5, A4 or Letter.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/recipe-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/recipe-md</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="card c1" href="examples/skillet-cornbread-seventies.html"><img src="shots/seventies.jpg" width="1120" height="1588" alt="A cornbread recipe in the seventies theme: a fat orange serif title, harvest stripes and numbered dots"></a>
+        <a class="card c2" href="examples/oyakodon-washoku.html"><img src="shots/washoku.jpg" width="1120" height="1588" alt="An oyakodon recipe in the washoku theme: Mincho type on washi paper with a vermilion seal"></a>
+        <a class="card c3" href="examples/arroz-doce-grandma.html"><img src="shots/grandma.jpg" width="1120" height="1588" alt="A Portuguese rice pudding recipe in the grandma theme: blue handwriting on a ruled card with tape and a coffee ring"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pitch" aria-label="In one sentence">
+    <div class="wrap">
+      <p>You say the recipe. <span>The agent writes it down, scales it with exact fractions, and lays it out like a cookbook page.</span></p>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-n" aria-hidden="true">1</span>
+          <h3>Tell it the recipe</h3>
+          <p>In your own words, in any language. The agent asks only for what is missing: an amount, a time, how many it serves.</p>
+          <blockquote class="ask">“One cup of toor dal, three cups of water, half a teaspoon of turmeric. Make it for eight.”</blockquote>
+        </li>
+        <li>
+          <span class="step-n" aria-hidden="true">2</span>
+          <h3>It checks every amount</h3>
+          <p>It writes a small JSON file and validates it. Scaling keeps fractions exact, and conversion never guesses a weight from a cup.</p>
+          <p class="math"><span>⅓ cup × 2</span> <b>= ⅔ cup</b></p>
+        </li>
+        <li>
+          <span class="step-n" aria-hidden="true">3</span>
+          <h3>You pick a look and print</h3>
+          <p>It shows three themes side by side. Pick one, and it renders one HTML file you print or save as PDF.</p>
+          <p class="sizes"><span>4×6 in</span><span>A5</span><span>A4</span><span>Letter</span><span>Cookbook</span></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band facts-band" aria-labelledby="facts-title">
+    <div class="wrap">
+      <h2 id="facts-title">Kitchen-honest by design</h2>
+      <ul class="facts">
+        <li><b>Exact fractions.</b> ⅓ cup for 4 is ⅔ cup for 8. Never 0.67. Ranges scale too: 2–3 chillies become 4–6.</li>
+        <li><b>No guessed weights.</b> Mass converts to mass and volume to volume, by a <a href="https://github.com/isatimur/recipe-md/blob/main/skills/recipe-md/references/units.md">published table</a>. A cup of flour stays a cup.</li>
+        <li><b>Times add up.</b> Prep, cook and rest print with their total. Oven temperatures switch between °C and °F.</li>
+        <li><b>Nutrition only if you give it.</b> The agent never estimates calories.</li>
+        <li><b>Any script.</b> Arabic runs right to left. Japanese, Polish and Portuguese print as written, with labels in the recipe’s language.</li>
+        <li><b>No dependencies.</b> One Node script. Playwright is optional, for PDF export.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes, five kitchens</h2>
+      <p class="section-lede">Each theme has its own type and layout. Every image here is real output from the engine. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/maqluba-farmhouse.html"><img src="shots/farmhouse.jpg" width="1120" height="1588" loading="lazy" alt="Farmhouse theme: an Arabic maqluba recipe, right to left, in a double-rule letterpress frame with ochre labels"></a>
+          <figcaption><b>farmhouse</b> Letterpress: wood-type title, Caslon text, ochre ink.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/pierogi-ruskie-minimal.html"><img src="shots/minimal.jpg" width="1120" height="1588" loading="lazy" alt="Minimal theme: a pierogi recipe with a heavy grotesk title, mono amounts and hairline rules"></a>
+          <figcaption><b>minimal</b> Swiss grid: tight grotesk, mono amounts, one red accent.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/arroz-doce-grandma.html"><img src="shots/grandma.jpg" width="1120" height="1588" loading="lazy" alt="Grandma theme: a Portuguese recipe in blue handwriting on a ruled index card"></a>
+          <figcaption><b>grandma</b> Blue ballpoint on a ruled card, tape and a coffee ring.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/skillet-cornbread-seventies.html"><img src="shots/seventies.jpg" width="1120" height="1588" loading="lazy" alt="Seventies theme: a cornbread recipe with an orange shadowed title, a gold time bar and a nutrition row"></a>
+          <figcaption><b>seventies</b> A 1970s cookbook: soft fat serif, harvest stripes.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/oyakodon-washoku.html"><img src="shots/washoku.jpg" width="1120" height="1588" loading="lazy" alt="Washoku theme: an oyakodon recipe in Mincho type with a vermilion seal and a vertical category"></a>
+          <figcaption><b>washoku</b> Mincho on washi, a vermilion seal, vertical type.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band formats" aria-labelledby="formats-title">
+    <div class="wrap">
+      <h2 id="formats-title">From one index card to a whole cookbook</h2>
+      <div class="format-grid">
+        <div class="format">
+          <h3>The 4×6 in card</h3>
+          <p>Ingredients on the front, method on the back. It fits the recipe box.</p>
+          <div class="card-pair">
+            <img src="shots/card-front.jpg" width="1152" height="768" loading="lazy" alt="Front of a 4×6 card in the grandma theme: the dal title and ingredients in two columns of handwriting">
+            <img src="shots/card-back.jpg" width="1152" height="768" loading="lazy" alt="Back of the same 4×6 card: six numbered method steps and a tip">
+          </div>
+        </div>
+        <div class="format">
+          <h3>The family cookbook</h3>
+          <p>List the recipe files. You get a cover, a contents page with page numbers, and notes pages up to a multiple of four, so it folds into a booklet.</p>
+          <div class="book">
+            <a href="examples/family-cookbook-farmhouse.html"><img src="shots/book-cover.jpg" width="1120" height="1588" loading="lazy" alt="Cookbook cover in the farmhouse theme: Around Our Table, by the Moreira-Haddad family"></a>
+            <a href="examples/family-cookbook-farmhouse.html"><img src="shots/book-contents.jpg" width="1120" height="1590" loading="lazy" alt="Cookbook contents page: six recipes with dotted leaders and page numbers, one title in Arabic"></a>
+            <a href="examples/family-cookbook-farmhouse.html"><img src="shots/book-recipe.jpg" width="1120" height="1590" loading="lazy" alt="A cookbook recipe page in the farmhouse theme: the Portuguese rice pudding with a folio and page number 3"></a>
+            <a href="examples/family-cookbook-washoku.html"><img src="shots/book-cover-washoku.jpg" width="1120" height="1588" loading="lazy" alt="The same cookbook cover in the washoku theme, with a red seal holding the letter A"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Six invented family recipes and the cookbook that binds them. Each opens as the real HTML page; every one is also built in all five themes.</p>
+      <ul class="examples">
+        <li><a href="examples/arroz-doce-grandma.html"><span class="ex-lang">Português</span><b>Arroz doce da Avó Lurdes</b><span>Rice pudding · grandma</span></a></li>
+        <li><a href="examples/maqluba-farmhouse.html"><span class="ex-lang">العربية</span><b lang="ar" dir="rtl">مقلوبة أم يوسف</b><span>Maqluba · farmhouse</span></a></li>
+        <li><a href="examples/oyakodon-washoku.html"><span class="ex-lang">English · 日本語</span><b>Mrs. Hayashi’s Oyakodon</b><span>Chicken and egg rice bowl · washoku</span></a></li>
+        <li><a href="examples/pierogi-ruskie-minimal.html"><span class="ex-lang">English · Polski</span><b>Babcia Zofia’s Pierogi Ruskie</b><span>Dumplings, makes 48 · minimal</span></a></li>
+        <li><a href="examples/skillet-cornbread-seventies.html"><span class="ex-lang">English (US)</span><b>Aunt Dolores’s Skillet Cornbread</b><span>Cups, sticks, °F, given nutrition · seventies</span></a></li>
+        <li><a href="examples/dal-tadka-seventies.html"><span class="ex-lang">English</span><b>Nani Kamala’s Dal Tadka</b><span>Grouped ingredients · seventies</span></a></li>
+        <li class="ex-book"><a href="examples/family-cookbook-farmhouse.html"><span class="ex-lang">Cookbook · 8 pages</span><b>Around Our Table</b><span>All six recipes, cover, contents, notes · farmhouse</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="band install-band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/recipe-md
+/plugin install recipe-md@recipe-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/recipe-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx recipe-md render dal.json \
+  --theme grandma --paper 4x6 \
+  --servings 8 --out dal.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><img src="favicon.svg" width="24" height="24" alt="">recipe-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/recipe-md">Source on GitHub</a>. All recipes and people on this page are invented.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
