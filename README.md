@@ -40,7 +40,7 @@ npx skills add isatimur/recipe-md
 Command line (Node 20 or newer):
 
 ```bash
-npx recipe-md render dal.json --theme grandma --paper 4x6 --out dal.html
+npx github:isatimur/recipe-md render dal.json --theme grandma --paper 4x6 --out dal.html
 ```
 
 ## Ask your agent
